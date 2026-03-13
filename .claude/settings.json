@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la \"c:/Users/chest/Projects/LandingPage/Refine&Reset\")",
+      "Bash(ls -la \"c:/Users/chest/Projects/LandingPage/Refine&Reset/src\")",
+      "Bash(ls \"c:/Users/chest/Projects/LandingPage/Refine&Reset/\")",
+      "Bash(cat \"c:/Users/chest/Projects/LandingPage/Refine&Reset/package.json\")",
+      "Bash(npm install:*)",
+      "Bash(./node_modules/.bin/tsc -b)",
+      "Bash(./node_modules/.bin/vite build:*)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\chest\\Projects\\LandingPage"
+    ]
+  }
+}
